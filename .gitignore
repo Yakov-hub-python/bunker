@@ -1,0 +1,48 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- uv / venv ---
+.venv/
+venv/
+env/
+
+# --- Сборка ---
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Окружение ---
+.env
+.env.*
+!.env.example
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- ОС ---
+.DS_Store
+Thumbs.db
+
+# --- Логи ---
+*.log
+logs/
+
+# --- Тесты / кеш ---
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- Проект ---
+*.db
+*.sqlite
+*.sqlite3
+data/
